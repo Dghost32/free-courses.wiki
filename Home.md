@@ -2,6 +2,7 @@ Welcome to the free-courses wiki!
 
 # Project links
 [Board](https://miro.com/app/board/uXjVIgT2Ozg=/)
+[AD](https://miro.com/app/board/uXjVIgT2Ozg=/?share_link_id=555317112159)
 
 # Vercel URL
 [Vercel](https://free-courses-zeta.vercel.app/)
