@@ -5,3 +5,6 @@ Welcome to the free-courses wiki!
 
 # Vercel URL
 [Vercel](https://free-courses-zeta.vercel.app/)
+
+# Related Docs
+[Next js](https://nextjs.org/learn/dashboard-app)
