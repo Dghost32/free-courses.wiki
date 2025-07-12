@@ -5,7 +5,7 @@ Welcome to the free-courses wiki!
 
 [AD: Architecture Diagram](https://miro.com/app/board/uXjVIgT2Ozg=/?share_link_id=555317112159)
 
-# Vercel URL
+# Vercel URL / Deployment
 [Vercel](https://free-courses-zeta.vercel.app/)
 
 # Related Docs
